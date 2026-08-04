@@ -14,6 +14,7 @@
 - add electric shower to bathroom https://youtu.be/jNqdgE4KyEY?si=njrhT6MRI48vuRZq 
     - No wait for hot water, cheaper. It's just better.
 - Try rendair.ai
+- Try DraftedAI (drafted.ai) — draw a shape, define rooms, set constraints; it generates floor plans, elevations and 3D designs. Y Combinator says 120,000 people made 325,000+ designs in the month to 2026-05-29. Source: https://x.com/ycombinator/status/2060390756154769500
 - Pergolas bioclimaticas
 - Mid Air woven playground? https://youtube.com/shorts/vfMidFUS3jE?si=zkaldV6lb_U6OpqP
 - Wood stove? Nope, we had at home for years and didn't use it. Maybe in the attic, but not inside.
