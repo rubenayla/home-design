@@ -294,3 +294,34 @@ covered porch bump on the long front side. Generated plans came out at ~189–19
 **Design tension it surfaced:** the bedroom wants east glazing for sunrise, but the garage/workshop
 also wants the end of the bar closest to vehicle access. On a single-storey east–west bar they
 compete for the same east end. In the 3-level version this resolves by putting the bedroom upstairs.
+
+### Level-0-only run in Drafted (2026-08-04, second design)
+
+Since Drafted is single-storey, the plan is to run one project per level. This was the ground floor:
+entrance and stair core, kitchen, pantry, bathroom + dressing, workshop/garage, utility, storage,
+east porch, terrace. Bedroom, offices and the piano room belong on +1; the play room on −1.
+
+**Custom footprints do work.** "Start my own" in the shape picker gives an editable rectangle with
+drag handles on each wall. Dragging a wall segment (rather than a corner) cuts a step into the
+outline, so an L-shape is easy. The footprint drawn for level 0, to reuse on the other levels:
+- main block **10.39 m × 11.79 m** (≈122 m²) — the part that repeats on −1 and +1
+- workshop/garage wing **7.57 m × 8.25 m** (≈62 m²) — single-storey, attached along one long side
+- overall bounding box 17.96 m × 15.06 m; enclosed area 184.88 m²; plus porch 21.3 m² and terrace
+  25.7 m² outside it
+
+**At least one bedroom is mandatory.** Primary Bed cannot be removed — the − button refuses to go
+below 1 and the room card offers no Delete. So the ground floor carries a bedroom whether or not the
+design wants one. Treated it as the guest room (the instrument-room notes already say it may double
+as a guest room), at S = 13.56 m².
+
+**The generator invents rooms that are not in the list.** The room list had 13 entries; scheme A came
+back with 15, having added a second Bathroom, a Closet and a Bedroom to fill the footprint. So the
+room list is a floor, not a ceiling.
+
+**It also ignores which limb of the footprint a room belongs in.** Scheme B put a 10.13 × 11.43 m
+garage (115 m²) in the main block and left the wing for living space — the opposite of the intent.
+Scheme A got it right. So expect to sift schemes rather than trust any single one.
+
+**Stair core:** Drafted has no stairs element at all, so the Foyer room (M, 13.19 m²) stands in for
+the entrance-plus-stair core. Nothing in the tool enforces that it lands in the same spot on each
+level — that has to be checked by eye across the three exports.
