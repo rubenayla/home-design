@@ -325,3 +325,21 @@ Scheme A got it right. So expect to sift schemes rather than trust any single on
 **Stair core:** Drafted has no stairs element at all, so the Foyer room (M, 13.19 m²) stands in for
 the entrance-plus-stair core. Nothing in the tool enforces that it lands in the same spot on each
 level — that has to be checked by eye across the three exports.
+
+### Corrections to the level-0 layout (2026-08-04)
+
+Rubén corrected the ground-floor arrangement after seeing the first schemes:
+
+- **Floor 0 has no bed at all.** The bedroom belongs on floor +1. The bedroom that appears on the
+  ground-floor plans is not a design choice — Drafted refuses to go below one bedroom (the − control
+  on Primary Bed stops at 1 and its room card offers no Delete, unlike every other room). Re-checked
+  with a 6-room list as well as a 2-room list; same result both times.
+- **Arrangement, in plan-view terms:** garage entry on the left, human entry at the top, kitchen on
+  the right. The main living space and garden start from the right-hand side of the house: the
+  kitchen can be opened up to eat outdoors, and the garden continues out from there.
+
+**Open contradiction with the written docs.** `docs/index.md` says the entrance is at the east with
+"the kitchen at the west of the entrance", and `docs/layout/index.md` says cars enter at the north.
+The corrected arrangement puts the kitchen and garden on the opposite side of the entry from the
+garage, which is a different relationship. Whether "right" means south or east has not been stated,
+so the compass mapping is still open. Filed in `tasks.md`.
