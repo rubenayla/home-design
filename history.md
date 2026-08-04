@@ -343,3 +343,21 @@ Rubén corrected the ground-floor arrangement after seeing the first schemes:
 The corrected arrangement puts the kitchen and garden on the opposite side of the entry from the
 garage, which is a different relationship. Whether "right" means south or east has not been stated,
 so the compass mapping is still open. Filed in `tasks.md`.
+
+### Corrected level-0 run, and a possible constraint on the porch (2026-08-04)
+
+Rebuilt the ground floor with the corrected arrangement: workshop/garage wing on the left, kitchen on
+the right opening onto the terrace, garden continuing out from that side. Footprint kept as before but
+mirrored — wing on the left (7.32 × 7.52 m as placed), main block on the right, 181 m² enclosed,
+110 m² heated, 12 rooms.
+
+**Two generation runs failed outright** ("Failed — no result" for all five schemes) with the Front
+Porch placed on the Back side of the canvas, which is where the human entrance was meant to go. The
+run succeeded immediately after the porch was moved to the Front side, everything else unchanged.
+Two failures with the porch at Back and one success with it at Front is suggestive, not proof — the
+queue was also visibly slower at the time, so a backend hiccup cannot be ruled out. Worth retesting
+before treating "Front Porch must sit on the Front side" as a rule.
+
+**Consequence for reading the plan:** the successful plan has the entrance at the bottom of the
+drawing rather than the top. Garage-left and kitchen-right are as intended, so the layout matches the
+brief up to a vertical flip of the page.
