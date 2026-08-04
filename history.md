@@ -376,3 +376,9 @@ programme at ~110 m² heated, and the confirmation that ~200 m² over three leve
 programme as written. Three designs remain in the account at
 `https://www.drafted.ai/app/studio/projects/73497` if anyone wants to revisit; note that everything
 published there is publicly readable.
+
+### Repository kept public (2026-08-04)
+
+Considered making the repo private, decided against it — it stays public. Related: designs published
+to Drafted are publicly readable too (see the Drafted entries above), so nothing about this project is
+being treated as private.
