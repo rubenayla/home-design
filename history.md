@@ -241,3 +241,56 @@ kitchen item.
 
 **Nothing judged stale and nothing dropped.** The `.agents/` board's In Progress and Done sections
 were both empty, so no completed or abandoned work needed preserving; all 4 items were live.
+
+## 2026-08-04 — First working size assumption (~200 m², 1000 m² lot), for AI plan generators
+
+Tried DraftedAI (`https://www.drafted.ai`), an AI floor-plan generator promoted by Y Combinator on
+2026-05-29. It is free — its own FAQ says "Drafted is completely free… download your plan as a PDF,
+CAD, or BIM file, all for free" — and the signup page repeats "No hidden in-app purchases or credit
+limits". The company raised $17.5M and press coverage says it plans to sell buildable plan packages
+at roughly $1,000–$2,000 later, so the free tool is the funnel. Its FAQ also says the output is for
+the schematic phase only and an architect/engineer is still needed for permitting.
+
+**The gap this exposed:** the docs specify rooms, adjacency and orientation in detail but state no
+floor area, footprint or lot size anywhere. Any plan generator needs those as its first input.
+
+**Working assumption chosen (not a final decision):**
+- House ≈ 200 m² total over 3 levels, ≈ 60–70 m² footprint per floor:
+  - level −1: play/living room (dark, isolated, close to the kitchen)
+  - level 0: entrance (east), kitchen, bathroom, workshop + garage (shared door)
+  - level +1: loft workspace, bedroom, instrument room
+  - plus attic (north side, under the non-solar roof slope) and rooftop
+- Lot ≈ 1000 m² (~30 × 33 m): house pushed to the north edge, evergreen screen north and west,
+  low deciduous fruit trees on the lower south side, car access from the north.
+
+Both numbers are placeholders picked to get generated plans to react to, not a target to build to.
+
+### What Drafted actually did (2026-08-04 session)
+
+Ran a full pass: room list → house shape → room placement → 5 generated plans. Project "Ruben House",
+metric units. Room list (17 entries incl. 2 auto-inserted hallways): Primary Bed S 13.6, Primary Bath
+L 12.7, Primary Closet L 8.9, Kitchen L 25.3, Pantry L 6.0, Living L 41.1, Den M 18.8, Office M 15.1
+×2, Garage L 57.5, Mudroom M 6.9, Utility Closet M 2.1, Storage M 9.2, Front Porch M 21.3, Outdoor
+Living S 25.7. Heated 192 m², total 303 m². Shape chosen from its presets: 29.26 m wide × 9.65 m deep
+main bar (long east–west, so one long roof slope can face south), garage bumped out at one end,
+covered porch bump on the long front side. Generated plans came out at ~189–192 m² heated.
+
+**Limits hit:**
+- **Single-storey only.** Multi-storey and basement are behind a waitlist ("We only support
+  single-story homes for now"), so the −1 / 0 / +1 / attic split cannot be modelled at all. Everything
+  got flattened onto one floor.
+- **No workshop, music room or gym in the room catalog.** The full catalog is: Primary Bed, Bedroom,
+  Primary Bath, Bathroom, Primary Closet, Bed Closet, Kitchen, Dining, Breakfast Nook, Pantry, Living,
+  Family Room, Den, Sunroom, Foyer, Front Porch, Outdoor Living, Office, Garage, Laundry, Mudroom,
+  Utility Closet, Storage. Garage stood in for the workshop and Den for the instrument room.
+- **Room sizes are S/M/L presets, not numbers.** Pantry maxes out at 6.04 m², far short of the
+  "huge food shelving" the kitchen notes call for.
+- **It overrides hand-placed rooms.** The bathroom was placed on the south wall and the generator
+  moved it to the west end in scheme A; kitchen and bedroom placements survived roughly.
+- **Every design is public.** Fetching `https://www.drafted.ai/app/drafts/<id>` while logged out
+  returns the full plan, the render and "Created by Rubén". Titles read like SEO pages
+  ("Free 1BR 0BA Bright House Plan").
+
+**Design tension it surfaced:** the bedroom wants east glazing for sunrise, but the garage/workshop
+also wants the end of the bar closest to vehicle access. On a single-storey east–west bar they
+compete for the same east end. In the 3-level version this resolves by putting the bedroom upstairs.

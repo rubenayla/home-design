@@ -15,6 +15,9 @@
     - No wait for hot water, cheaper. It's just better.
 - Try rendair.ai
 - Try DraftedAI (drafted.ai) — draw a shape, define rooms, set constraints; it generates floor plans, elevations and 3D designs. Y Combinator says 120,000 people made 325,000+ designs in the month to 2026-05-29. Source: https://x.com/ycombinator/status/2060390756154769500
+    - Tried 2026-08-04. Free, metric, exports CAD/BIM/PDF. Single-storey only (multi-storey and basement are waitlisted), so it cannot express the -1 / 0 / +1 / attic split. No workshop, music room or gym in its room catalog. Room sizes are S/M/L presets only. Every design it makes is publicly readable with the creator's name on it. Details in history.md.
+- Decide the target floor area and lot size for the house. Nothing in docs/ states either, yet every plan generator asks for them first. Working assumption used so far: ~200 m2 heated over 3 levels on a ~1000 m2 lot (see history.md, 2026-08-04).
+- Resolve the east-end conflict between the bedroom and the garage/workshop. The bedroom wants east glazing to wake with the sunrise (docs/layout/bedroom.md); the workshop shares its door with the garage and wants vehicle access (docs/layout/index.md). On one storey they compete for the same end of the house.
 - Pergolas bioclimaticas
 - Mid Air woven playground? https://youtube.com/shorts/vfMidFUS3jE?si=zkaldV6lb_U6OpqP
 - Wood stove? Nope, we had at home for years and didn't use it. Maybe in the attic, but not inside.
