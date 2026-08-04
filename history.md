@@ -361,3 +361,18 @@ before treating "Front Porch must sit on the Front side" as a rule.
 **Consequence for reading the plan:** the successful plan has the entrance at the bottom of the
 drawing rather than the top. Garage-left and kitchen-right are as intended, so the layout matches the
 brief up to a vertical flip of the page.
+
+### Verdict: Drafted parked (2026-08-04)
+
+Stopping here — the tool costs more effort than the plans are worth at this stage. What made it slow:
+the single-storey limit forces one project per level with nothing tying the levels together; at least
+one bedroom is mandatory even on a floor that should have none; room sizes are S/M/L presets rather
+than numbers; the generator adds rooms that were not asked for and ignores which limb of the footprint
+a room belongs in; hand-placed rooms get overridden; and two runs failed outright with no explanation.
+
+What is worth keeping from it: the footprint dimensions worked out here (main block ~10.4 × 11.8 m
+repeating on each level, plus a single-storey workshop/garage wing ~7.3 × 7.5 m), the ground-floor room
+programme at ~110 m² heated, and the confirmation that ~200 m² over three levels is too small for the
+programme as written. Three designs remain in the account at
+`https://www.drafted.ai/app/studio/projects/73497` if anyone wants to revisit; note that everything
+published there is publicly readable.
