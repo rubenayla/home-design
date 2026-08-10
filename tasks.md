@@ -1,5 +1,10 @@
 # TODO
 
+Done items do not stay on the board. When one closes, move it — with its date and closing note —
+to `tasks/done-archive.md`, which holds nothing actionable. Exception: a done step of a task that is
+still open stays put, since archiving it strips the remaining open step of the context saying what
+was already settled. A cluster moves to the archive whole, once its last step closes.
+
 - kitchen unload dishwasher with 0 steps, no need to move. drawers with holders maybe, or just the over-kitchen thing.
 - Research porcelanic materials for the countertop. Porcelanic (sintered stone / porcelain slab) is heat-resistant, chemical-resistant, scratch-resistant, and cheap compared to natural stone. Investigate brands (Neolith, Dekton, Laminam), thickness options, edge finishing, and cost per m2. Add findings to docs.
 

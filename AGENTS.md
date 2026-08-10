@@ -39,8 +39,11 @@ discovered work to root `tasks.md` directly.
 Status markers in root `tasks.md`:
 - `- [ ]` Ready
 - `- [->]` In Progress (with agent ID and date)
-- `- [x]` Done (with date)
 - `- [!]` Blocked (with reason)
+
+Done items do not stay on the board. When one closes, move it — with its date and closing note —
+to `tasks/done-archive.md`, which holds nothing actionable, except a done step of a task that is
+still open, which stays put until the whole cluster closes.
 
 ## Useful Commands
 
