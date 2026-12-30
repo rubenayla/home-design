@@ -398,3 +398,16 @@ Keep a shared record of every printed prefix, including unused stickers. When pr
 discard any generated UUID whose prefix is already in that record or on the new sheet. Record the
 new prefixes before distributing the stickers. This check happens when making sheets, so anyone can
 label a box by taking the next unused sticker without consulting the inventory.
+
+## 2026-12-30 — Wardrobe access and inventory handling
+
+The [revised wardrobe concept](renders/wardrobe.png) puts a daily rotation of shirts and trousers,
+a removable clear T-shirt bin, and shallow lift-out belt trays behind one door. The other clothing
+bays retain double rails and full-length hanging. The open aisle provides room to handle boxes.
+Check door handing and the inside-corner filler against both adjacent door swings on a measured plan.
+
+Use adjustable inventory shelves, one box deep, with a reachable landing shelf for boxes waiting to
+be put away and a full-height compartment for bulky items. Start with matching clear lidded boxes.
+Before fixing the cabinet dimensions, mock up one bay with a loaded 45-litre SAMLA box and its lid.
+Check that both hands clear the door and hinges, and that someone can pull the box out and turn with
+it. The inventory can record just a room or an unknown location while a box is between shelf positions.
