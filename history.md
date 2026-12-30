@@ -382,3 +382,19 @@ published there is publicly readable.
 Considered making the repo private, decided against it — it stays public. Related: designs published
 to Drafted are publicly readable too (see the Drafted entries above), so nothing about this project is
 being treated as private.
+
+## 2026-12-30 — Preprinted labels for a shared box inventory
+
+The inventory should work when several people add boxes independently and boxes end up in different
+rooms or houses. A box keeps its identity when it moves or its contents change. Anyone can label it
+offline and record its contents and last known location later.
+
+Preprint sheets of stickers with one universally unique identifier (UUID) per sticker. Encode the
+full UUID in a QR code and print its first six hexadecimal characters in uppercase underneath, such
+as `7A3F2C`. The printed prefix is easy to read aloud or type into an inventory search. It comes
+directly from the full identifier.
+
+Keep a shared record of every printed prefix, including unused stickers. When preparing a sheet,
+discard any generated UUID whose prefix is already in that record or on the new sheet. Record the
+new prefixes before distributing the stickers. This check happens when making sheets, so anyone can
+label a box by taking the next unused sticker without consulting the inventory.
