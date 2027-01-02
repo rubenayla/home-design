@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>House study</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #dce5eb;
+        color: #172f32;
+        font:
+          14px system-ui,
+          sans-serif;
+      }
+      canvas {
+        width: 100vw;
+        height: 100dvh;
+        display: block;
+        touch-action: none;
+        cursor: grab;
+      }
+      canvas:active {
+        cursor: grabbing;
+      }
+      aside {
+        position: fixed;
+        top: 16px;
+        left: 16px;
+        width: 246px;
+        max-width: calc(100vw - 32px);
+        border-radius: 14px;
+        background: #fafbf8f5;
+        box-shadow: 0 4px 22px #1e31311a;
+        padding: 14px;
+      }
+      summary {
+        font-weight: 650;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      label {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        margin: 12px 0 5px;
+      }
+      select,
+      button {
+        font: inherit;
+        color: inherit;
+        background: #e8ede8;
+        padding: 8px;
+        border: 0;
+        border-radius: 7px;
+        cursor: pointer;
+        width: 100%;
+      }
+      .row {
+        display: flex;
+        gap: 4px;
+      }
+      button[aria-pressed='true'] {
+        color: white;
+        background: #26574e;
+      }
+      #help,
+      #sunInfo {
+        color: #435956;
+        font-size: 12px;
+        line-height: 1.45;
+        margin: 8px 0 0;
+      }
+      #error {
+        color: #8d291b;
+      }
+      #north {
+        position: fixed;
+        right: 20px;
+        top: 20px;
+        width: 48px;
+        height: 48px;
+        background: #fafbf8de;
+        border-radius: 50%;
+        text-align: center;
+        font-weight: 700;
+        line-height: 22px;
+        pointer-events: none;
+      }
+      #north::after {
+        content: '';
+        display: block;
+        margin: 0 auto;
+        border: 8px solid transparent;
+        border-bottom: 20px solid #26574e;
+        border-top: 0;
+        width: 0;
+      }
+      @media (max-width: 720px) {
+        aside {
+          top: 10px;
+          left: 10px;
+          max-height: 86dvh;
+          overflow-y: auto;
+        }
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.min.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <canvas aria-label="Interactive house model"></canvas>
+    <aside>
+      <details open>
+        <summary>House study</summary>
+        <label for="view">View</label>
+        <select id="view">
+          <option value="outside">South-east exterior</option>
+          <option value="roof">Roof and terrace</option>
+          <option value="terrace">On the terrace</option>
+          <option value="site">West · site profile</option>
+          <option value="garage">North garage</option>
+          <option value="entrance">East entrance</option>
+          <option value="garden">South garden</option>
+          <option value="inside">Ground floor</option>
+          <option value="bedroom">East bedroom</option>
+        </select>
+        <label>Navigation</label>
+        <div class="row"><button id="orbit">Orbit</button><button id="walk">Walk</button></div>
+        <label for="terrain">Terrain</label>
+        <select id="terrain">
+          <option value="SiteFlat">Flat</option>
+          <option value="SiteSlope" selected>15% south slope</option>
+        </select>
+        <label for="pergola">Pergola</label>
+        <select id="pergola">
+          <option value="PergolaEast">East</option>
+          <option value="PergolaSouth">South</option>
+          <option value="">None</option>
+        </select>
+        <label for="sun">Sun · 41° N</label>
+        <select id="sun">
+          <option value="8,0">Equinox · 08:00</option>
+          <option value="9,0" selected>Equinox · 09:00</option>
+          <option value="12,23.44">Summer · 12:00</option>
+          <option value="12,-23.44">Winter · 12:00</option>
+          <option value="12,0">Equinox · 12:00</option>
+          <option value="17,0">Equinox · 17:00</option>
+        </select>
+        <p id="sunInfo"></p>
+        <label for="cut">Show up to</label>
+        <select id="cut">
+          <option value="all">Roof</option>
+          <option value="upper">Upper floor</option>
+          <option value="ground">Ground floor</option>
+          <option value="basement">Basement</option>
+        </select>
+        <p id="help">Loading model…</p>
+        <p id="error" role="alert"></p>
+      </details>
+    </aside>
+    <div id="north" title="North">N</div>
+    <script type="module" src="./viewer.js"></script>
+  </body>
+</html>
